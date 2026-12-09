@@ -106,6 +106,6 @@ Current schedule:
 
 ## Author
 
-**Thanuj Hennayake**
+**Gayan Hennayake**
 
 GitHub: https://github.com/Thanuj-g
